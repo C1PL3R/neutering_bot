@@ -1,0 +1,14 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "neutering_bot_db",
+            "database": "neutering_bot_db",
+            "username": "postgres",
+            "password": "2008"
+        }
+    ]
+}
